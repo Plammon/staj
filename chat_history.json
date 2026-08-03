@@ -1,0 +1,72 @@
+[
+  {
+    "turn": 1,
+    "question": "En çok satış yapılan ilk 3 ürünü ve miktarını getir",
+    "sql": "SELECT \n    cditemdesc.itemdescription AS product_name,\n    SUM(trstock.out_qty1) AS total_sold_quantity\nFROM \n    trstock\nJOIN \n    cditem ON trstock.itemcode = cditem.itemcode AND trstock.itemtypecode = cditem.itemtypecode\nJOIN \n    cditemdesc ON cditem.itemcode = cditemdesc.itemcode AND cditem.itemtypecode = cditemdesc.itemtypecode\nWHERE \n    trstock.transtypecode = 1\nGROUP BY \n    cditemdesc.itemdescription\nORDER BY \n    total_sold_quantity DESC\nLIMIT 3;",
+    "status": "SUCCESS",
+    "row_count": 3
+  },
+  {
+    "turn": 2,
+    "question": "Bu ürünlerden en çok satılanının adını tek satırda listele",
+    "sql": "SELECT \n    cditemdesc.itemdescription AS product_name\nFROM \n    trstock\nJOIN \n    cditem ON trstock.itemcode = cditem.itemcode AND trstock.itemtypecode = cditem.itemtypecode\nJOIN \n    cditemdesc ON cditem.itemcode = cditemdesc.itemcode AND cditem.itemtypecode = cditemdesc.itemtypecode\nWHERE \n    trstock.transtypecode = 1\nGROUP BY \n    cditemdesc.itemdescription\nORDER BY \n    SUM(trstock.out_qty1) DESC\nLIMIT 1;",
+    "status": "SUCCESS",
+    "row_count": 1
+  },
+  {
+    "turn": 3,
+    "question": "Peki bu ürün hangi depodan çıkış yapılmış?",
+    "sql": "SELECT \n    cdwarehousedesc.warehousedescription AS warehouse_name,\n    SUM(trstock.out_qty1) AS total_sold_quantity\nFROM \n    trstock\nJOIN \n    cditem ON trstock.itemcode = cditem.itemcode AND trstock.itemtypecode = cditem.itemtypecode\nJOIN \n    cditemdesc ON cditem.itemcode = cditemdesc.itemcode AND cditem.itemtypecode = cditemdesc.itemtypecode\nJOIN \n    cdwarehouse ON trstock.warehousecode = cdwarehouse.warehousecode\nJOIN \n    cdwarehousedesc ON cdwarehouse.warehousecode = cdwarehousedesc.warehousecode\nWHERE \n    trstock.transtypecode = 1 AND trstock.itemcode = 'bu ürün'\nGROUP BY \n    cdwarehousedesc.warehousedescription\nORDER BY \n    total_sold_quantity DESC\nLIMIT 1;",
+    "status": "SUCCESS",
+    "row_count": 0
+  },
+  {
+    "turn": 4,
+    "question": "Bu ürünleri satın alan şirketlerin ünvanlarını getir",
+    "sql": "SELECT \n    cdcurraccdesc.curraccdescription AS company_name,\n    SUM(trstock.in_qty1) AS total_purchased_quantity\nFROM \n    trstock\nJOIN \n    cditem ON trstock.itemcode = cditem.itemcode AND trstock.itemtypecode = cditem.itemtypecode\nJOIN \n    cditemdesc ON cditem.itemcode = cditemdesc.itemcode AND cditem.itemtypecode = cditemdesc.itemtypecode\nJOIN \n    cdcurracc ON trstock.curracccode = cdcurracc.curracccode AND trstock.curracctypecode = cdcurracc.curracctypecode\nJOIN \n    cdcurraccdesc ON cdcurracc.curracccode = cdcurraccdesc.curracccode AND cdcurracc.curracctypecode = cdcurraccdesc.curracctypecode\nWHERE \n    trstock.transtypecode = 2 AND trstock.itemcode = 'bu ürün'\nGROUP BY \n    cdcurraccdesc.curraccdescription\nORDER BY \n    total_purchased_quantity DESC;",
+    "status": "SUCCESS",
+    "row_count": 0
+  },
+  {
+    "turn": 5,
+    "question": "Sadece Keçiören Ticaret A.Ş. şirketine yapılan satışları listele",
+    "sql": "SELECT \n    cditemdesc.itemdescription AS product_name,\n    SUM(trstock.out_qty1) AS total_sold_quantity,\n    cdwarehousedesc.warehousedescription AS warehouse_name,\n    trstock.batchcode,\n    trstock.manufacturedate,\n    trstock.expirydate,\n    trstock.linedescription\nFROM \n    trstock\nJOIN \n    cditem ON trstock.itemcode = cditem.itemcode AND trstock.itemtypecode = cditem.itemtypecode\nJOIN \n    cditemdesc ON cditem.itemcode = cditemdesc.itemcode AND cditem.itemtypecode = cditemdesc.itemtypecode\nJOIN \n    cdwarehouse ON trstock.warehousecode = cdwarehouse.warehousecode\nJOIN \n    cdwarehousedesc ON cdwarehouse.warehousecode = cdwarehousedesc.warehousecode\nJOIN \n    cdcurracc ON trstock.curracccode = cdcurracc.curracccode AND trstock.curracctypecode = cdcurracc.curracctypecode\nJOIN \n    cdcurraccdesc ON cdcurracc.curracccode = cdcurraccdesc.curracccode AND cdcurracc.curracctypecode = cdcurraccdesc.curracctypecode\nWHERE \n    trstock.transtypecode = 1 \n    AND cdcurraccdesc.curraccdescription ILIKE '%Keçiören Ticaret A.Ş.%'\nGROUP BY \n    product_name, warehouse_name, batchcode, manufacturedate, expirydate, linedescription\nORDER BY \n    total_sold_quantity DESC;",
+    "status": "SUCCESS",
+    "row_count": 3
+  },
+  {
+    "turn": 6,
+    "question": "Bu şirkete satılan ürünlerin toplam satış tutarı/miktarını hesapla",
+    "sql": "SELECT \n    cditemdesc.itemdescription AS product_name,\n    SUM(trstock.out_qty1) AS total_sold_quantity\nFROM \n    trstock\nJOIN \n    cditem ON trstock.itemcode = cditem.itemcode AND trstock.itemtypecode = cditem.itemtypecode\nJOIN \n    cditemdesc ON cditem.itemcode = cditemdesc.itemcode AND cditem.itemtypecode = cditemdesc.itemtypecode\nJOIN \n    cdcurracc ON trstock.curracccode = cdcurracc.curracccode AND trstock.curracctypecode = cdcurracc.curracctypecode\nJOIN \n    cdcurraccdesc ON cdcurracc.curracccode = cdcurraccdesc.curracccode AND cdcurracc.curracctypecode = cdcurraccdesc.curracctypecode\nWHERE \n    trstock.transtypecode = 1 \n    AND cdcurraccdesc.curraccdescription ILIKE '%Keçiören Ticaret A.Ş.%'\nGROUP BY \n    product_name;",
+    "status": "SUCCESS",
+    "row_count": 3
+  },
+  {
+    "turn": 7,
+    "question": "Anadolu Tekstil Sanayi şirketine satılan ürün var mı?",
+    "sql": "SELECT \n    cditemdesc.itemdescription AS product_name,\n    SUM(trstock.out_qty1) AS total_sold_quantity\nFROM \n    trstock\nJOIN \n    cditem ON trstock.itemcode = cditem.itemcode AND trstock.itemtypecode = cditem.itemtypecode\nJOIN \n    cditemdesc ON cditem.itemcode = cditemdesc.itemcode AND cditem.itemtypecode = cditemdesc.itemtypecode\nJOIN \n    cdcurracc ON trstock.curracccode = cdcurracc.curracccode AND trstock.curracctypecode = cdcurracc.curracctypecode\nJOIN \n    cdcurraccdesc ON cdcurracc.curracccode = cdcurraccdesc.curracccode AND cdcurracc.curracctypecode = cdcurraccdesc.curracctypecode\nWHERE \n    trstock.transtypecode = 1 \n    AND cdcurraccdesc.curraccdescription ILIKE '%Anadolu Tekstil Sanayi%'\nGROUP BY \n    product_name;",
+    "status": "SUCCESS",
+    "row_count": 1
+  },
+  {
+    "turn": 8,
+    "question": "Satış yapılan tüm depoların adlarını ve kodlarını listele",
+    "sql": "SELECT \n    cdwarehousedesc.warehousedescription AS warehouse_name,\n    cdwarehouse.warehousecode AS warehouse_code\nFROM \n    trstock\nJOIN \n    cdwarehouse ON trstock.warehousecode = cdwarehouse.warehousecode\nJOIN \n    cdwarehousedesc ON cdwarehouse.warehousecode = cdwarehousedesc.warehousecode\nWHERE \n    trstock.transtypecode = 1\nGROUP BY \n    warehouse_name, warehouse_code;",
+    "status": "SUCCESS",
+    "row_count": 1
+  },
+  {
+    "turn": 9,
+    "question": "Ana Depo (Merkez) deposundan satılan tüm ürün adlarını getir",
+    "sql": "SELECT \n    cditemdesc.itemdescription AS product_name,\n    SUM(trstock.out_qty1) AS total_sold_quantity\nFROM \n    trstock\nJOIN \n    cditem ON trstock.itemcode = cditem.itemcode AND trstock.itemtypecode = cditem.itemtypecode\nJOIN \n    cditemdesc ON cditem.itemcode = cditemdesc.itemcode AND cditem.itemtypecode = cditemdesc.itemtypecode\nJOIN \n    cdwarehouse ON trstock.warehousecode = cdwarehouse.warehousecode\nJOIN \n    cdwarehousedesc ON cdwarehouse.warehousecode = cdwarehousedesc.warehousecode\nWHERE \n    trstock.transtypecode = 1 \n    AND cdwarehousedesc.warehousedescription ILIKE '%Ana Depo (Merkez)%'\nGROUP BY \n    product_name;",
+    "status": "SUCCESS",
+    "row_count": 10
+  },
+  {
+    "turn": 10,
+    "question": "Son olarak, şu ana kadar sorguladığımız tüm şirket adlarını tekrarsız listele",
+    "sql": "SELECT DISTINCT \n    cdcurraccdesc.curraccdescription AS company_name\nFROM \n    trstock\nJOIN \n    cditem ON trstock.itemcode = cditem.itemcode AND trstock.itemtypecode = cditem.itemtypecode\nJOIN \n    cditemdesc ON cditem.itemcode = cditemdesc.itemcode AND cditem.itemtypecode = cditemdesc.itemtypecode\nJOIN \n    cdcurracc ON trstock.curracccode = cdcurracc.curracccode AND trstock.curracctypecode = cdcurracc.curracctypecode\nJOIN \n    cdcurraccdesc ON cdcurracc.curracccode = cdcurraccdesc.curracccode AND cdcurracc.curracctypecode = cdcurraccdesc.curracctypecode;",
+    "status": "SUCCESS",
+    "row_count": 10
+  }
+]

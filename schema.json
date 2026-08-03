@@ -1,0 +1,3800 @@
+{
+  "cdcity": {
+    "aciklama": "Şehir/İl kodlarının tutulduğu ana tanım tablosu.",
+    "kayit_sayisi": 5,
+    "sutunlar": [
+      {
+        "sutun": "citycode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Şehir/İl kodu (Örn: 34, 35, 06)"
+      },
+      {
+        "sutun": "statecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Bağlı olduğu eyalet/bölge kodu"
+      },
+      {
+        "sutun": "isblocked",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Şehir kaydı engelli/pasif mi?"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Satırın benzersiz tekil kimliği (UUID)"
+      }
+    ]
+  },
+  "cdcitydesc": {
+    "aciklama": "Şehir/İl isimlerinin ve dil bazlı açıklamalarının tutulduğu tablo.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "citycode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Şehir kodu"
+      },
+      {
+        "sutun": "langcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Dil kodu (Örn: TR, EN)"
+      },
+      {
+        "sutun": "citydescription",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Şehir/İl adı (Örn: İstanbul, İzmir, Ankara)"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "cdcolordesc": {
+    "aciklama": "Ürün renk tanımları ve dil bazlı renk isimleri tablosu.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "colorcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Renk kodu"
+      },
+      {
+        "sutun": "langcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Dil kodu"
+      },
+      {
+        "sutun": "colordescription",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Renk adı (Örn: Kırmızı, Mavi, Siyah)"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "cdcostofgoodssoldperiod": {
+    "aciklama": "Satılan Malın Maliyeti (SMM) muhasebe hesaplama dönemleri tablosu.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "companycode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Şirket kodu"
+      },
+      {
+        "sutun": "costofgoodssoldperiodcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Maliyet dönemi kodu"
+      },
+      {
+        "sutun": "enddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Dönem bitiş tarihi"
+      },
+      {
+        "sutun": "isblocked",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Dönem kapalı/engelli mi?"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "cdcountrydesc": {
+    "aciklama": "Ülke tanımları ve dil bazlı ülke isimleri tablosu.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "countrycode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ülke kodu (Örn: TR, US, DE)"
+      },
+      {
+        "sutun": "langcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Dil kodu"
+      },
+      {
+        "sutun": "countrydescription",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ülke adı (Örn: Türkiye, Almanya)"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "cdcurracc": {
+    "aciklama": "Cari Hesaplar ana tablosu (Müşteriler, Tedarikçiler, Şirketler). Kimlik, vergi, ödeme koşulları ve banka bilgilerini tutar.",
+    "kayit_sayisi": 20,
+    "sutunlar": [
+      {
+        "sutun": "curracctypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cari tür kodu (1: Müşteri, 2: Tedarikçi, 3: Personel vb.)"
+      },
+      {
+        "sutun": "curracccode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cari hesap kodu (Benzersiz cari koda karşılık gelir)"
+      },
+      {
+        "sutun": "companycode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Bağlı olduğu şirket kodu"
+      },
+      {
+        "sutun": "officecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Bağlı olduğu ofis/şube kodu"
+      },
+      {
+        "sutun": "titlecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Unvan kodu"
+      },
+      {
+        "sutun": "firstname",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cari şahıs ise adı"
+      },
+      {
+        "sutun": "patronym",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Baba adı"
+      },
+      {
+        "sutun": "lastname",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cari şahıs ise soyadı"
+      },
+      {
+        "sutun": "firstlastname",
+        "tip": "character varying",
+        "null_olabilir_mi": "YES",
+        "aciklama": "Ad Soyad birleşik metni"
+      },
+      {
+        "sutun": "fullname",
+        "tip": "character varying",
+        "null_olabilir_mi": "YES",
+        "aciklama": "Cari tam unvanı / Tam adı"
+      },
+      {
+        "sutun": "isindividualacc",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Bireysel şahıs carisi mi? (True: Şahıs, False: Kurumsal Şirket)"
+      },
+      {
+        "sutun": "taxofficecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Vergi dairesi kodu"
+      },
+      {
+        "sutun": "taxnumber",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Vergi numarası"
+      },
+      {
+        "sutun": "identitynum",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "TC Kimlik No"
+      },
+      {
+        "sutun": "mersisnum",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "MERSİS numarası"
+      },
+      {
+        "sutun": "issubjecttoeinvoice",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "E-Fatura mükellefi mi?"
+      },
+      {
+        "sutun": "issubjecttoeshipment",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "E-İrsaliye mükellefi mi?"
+      },
+      {
+        "sutun": "isarrangecommercialinvoice",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ticari fatura düzenlenecek mi?"
+      },
+      {
+        "sutun": "agreementdate",
+        "tip": "date",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Sözleşme tarihi"
+      },
+      {
+        "sutun": "paymentterm",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ödeme vadesi (gün)"
+      },
+      {
+        "sutun": "duedateformulacode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Vade hesaplama formül kodu"
+      },
+      {
+        "sutun": "usemanufacturing",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Üretimde kullanılabilir mi?"
+      },
+      {
+        "sutun": "permitcreditbalance",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Alacak bakiyesine izin verilsin mi?"
+      },
+      {
+        "sutun": "datalanguagecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Veri dili kodu"
+      },
+      {
+        "sutun": "currencycode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Varsayılan para birimi kodu (TRY, USD, EUR)"
+      },
+      {
+        "sutun": "creditlimit",
+        "tip": "numeric",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kredi / Kredi riski limiti tutarı"
+      },
+      {
+        "sutun": "exchangetypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Döviz kuru tipi"
+      },
+      {
+        "sutun": "allowonlyselectedcurrency",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Sadece seçili para birimine izin ver"
+      },
+      {
+        "sutun": "isvip",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "VIP müşteri mi?"
+      },
+      {
+        "sutun": "issendadvertsms",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Reklam/Pazarlama SMS'i gönderilebilir mi?"
+      },
+      {
+        "sutun": "issendadvertmail",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Reklam/Pazarlama e-postası gönderilebilir mi?"
+      },
+      {
+        "sutun": "customertypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Müşteri türü kodu"
+      },
+      {
+        "sutun": "vendortypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Tedarikçi türü kodu"
+      },
+      {
+        "sutun": "storehierarchyid",
+        "tip": "integer",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Mağaza hiyerarşi kimliği"
+      },
+      {
+        "sutun": "customerdiscountgrcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Müşteri iskonto grubu kodu"
+      },
+      {
+        "sutun": "customermarkupgrcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Müşteri kar marjı grubu kodu"
+      },
+      {
+        "sutun": "curracclotgrcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cari parti/lot grubu kodu"
+      },
+      {
+        "sutun": "customerpaymentplangrcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Müşteri ödeme planı grubu kodu"
+      },
+      {
+        "sutun": "retailsalepricegroupcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Perakende satış fiyat grubu kodu"
+      },
+      {
+        "sutun": "wholesalepricegroupcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Toptan satış fiyat grubu kodu"
+      },
+      {
+        "sutun": "promotiongroupcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Promosyon grubu kodu"
+      },
+      {
+        "sutun": "saleschannelcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Satış kanalı kodu (Örn: E-Ticaret, Mağaza, Toptan)"
+      },
+      {
+        "sutun": "barcodetypecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Barkod tipi kodu"
+      },
+      {
+        "sutun": "costcentercode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Masraf merkezi kodu"
+      },
+      {
+        "sutun": "gltypecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Genel muhasebe tipi kodu"
+      },
+      {
+        "sutun": "customerasnnumberisrequiredforshipments",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Sevkiyatlarda ASN (Ön Sevkiyat Bildirimi) numarası zorunlu mu?"
+      },
+      {
+        "sutun": "bankcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Banka kodu"
+      },
+      {
+        "sutun": "bankbranchcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Banka şube kodu"
+      },
+      {
+        "sutun": "bankacctypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Banka hesap tipi kodu"
+      },
+      {
+        "sutun": "iban",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "IBAN numarası"
+      },
+      {
+        "sutun": "swiftcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "SWIFT kodu"
+      },
+      {
+        "sutun": "bankaccno",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Banka hesap numarası"
+      },
+      {
+        "sutun": "minbalance",
+        "tip": "numeric",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Minimum bakiye limiti"
+      },
+      {
+        "sutun": "usebankacconstore",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Banka hesabını mağazada kullan"
+      },
+      {
+        "sutun": "accountopeningdate",
+        "tip": "date",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cari hesap açılış tarihi"
+      },
+      {
+        "sutun": "accountclosingdate",
+        "tip": "date",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cari hesap kapanış tarihi"
+      },
+      {
+        "sutun": "einvoiceconfirmationruleid",
+        "tip": "uuid",
+        "null_olabilir_mi": "YES",
+        "aciklama": "E-fatura onay kuralı kimliği"
+      },
+      {
+        "sutun": "purchaserequisitionrequired",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Satın alma talebi zorunlu mu?"
+      },
+      {
+        "sutun": "usedbsintegration",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Doğrudan Borçlandırma Sistemi (DBS) entegrasyonu kullanılıyor mu?"
+      },
+      {
+        "sutun": "dbsaccountcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "DBS hesap kodu"
+      },
+      {
+        "sutun": "isblocked",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cari engelli/pasif mi?"
+      },
+      {
+        "sutun": "islocked",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cari kilitli mi?"
+      },
+      {
+        "sutun": "lockeddate",
+        "tip": "date",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cari kilitlenme tarihi"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      },
+      {
+        "sutun": "useserialnumbertracking",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Seri numarası takibi yapılsın mı?"
+      },
+      {
+        "sutun": "einvoicestartdate",
+        "tip": "date",
+        "null_olabilir_mi": "NO",
+        "aciklama": "E-fatura başlangıç tarihi"
+      },
+      {
+        "sutun": "eshipmentstartdate",
+        "tip": "date",
+        "null_olabilir_mi": "NO",
+        "aciklama": "E-irsaliye başlangıç tarihi"
+      },
+      {
+        "sutun": "vendorpaymentplangrcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Tedarikçi ödeme planı grubu kodu"
+      },
+      {
+        "sutun": "eraid",
+        "tip": "uuid",
+        "null_olabilir_mi": "YES",
+        "aciklama": "ERA entegrasyon kimliği"
+      },
+      {
+        "sutun": "eraupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "ERA güncelleme tarihi"
+      }
+    ]
+  },
+  "cdcurraccattributedesc": {
+    "aciklama": "Cari hesap özel nitelik ve nitelik açıklamaları tablosu.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "curracctypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cari tür kodu"
+      },
+      {
+        "sutun": "attributetypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Özellik/Nitelik tipi kodu"
+      },
+      {
+        "sutun": "attributecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Özellik/Nitelik kural kodu"
+      },
+      {
+        "sutun": "langcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Dil kodu"
+      },
+      {
+        "sutun": "attributedescription",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cari özellik/nitelik açıklaması"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "cdcurraccdesc": {
+    "aciklama": "Cari Hesap unvanlarının ve şirket/kişi adlarının tutulduğu KRİTİK tanım tablosu. Şirket/Cari adı aramalarında kullanılır.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "curracctypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cari tür kodu (cdcurracc tablosuyla JOIN için zorunludur)"
+      },
+      {
+        "sutun": "curracccode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cari hesap kodu (cdcurracc tablosuyla JOIN için zorunludur)"
+      },
+      {
+        "sutun": "langcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Dil kodu (Örn: TR)"
+      },
+      {
+        "sutun": "curraccdescription",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cari Şirket Unvanı / Müşteri Adı (Şirket aramalarında ILIKE ile sorgulanan kolon)"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "cddistrict": {
+    "aciklama": "İlçe kodlarının tutulduğu tanım tablosu.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "districtcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İlçe kodu"
+      },
+      {
+        "sutun": "citycode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Bağlı olduğu şehir/il kodu"
+      },
+      {
+        "sutun": "isblocked",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İlçe engelli/pasif mi?"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "cddistrictdesc": {
+    "aciklama": "İlçe isimlerinin ve dil bazlı açıklamalarının tutulduğu tablo.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "districtcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İlçe kodu"
+      },
+      {
+        "sutun": "langcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Dil kodu"
+      },
+      {
+        "sutun": "districtdescription",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İlçe adı (Örn: Kadıköy, Çankaya, Konak)"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "cditem": {
+    "aciklama": "Ürün / Stok ana tablosu. Ürünün stok kodu, tipi, birimi, izleme parametreleri ve kurallarını tutar.",
+    "kayit_sayisi": 14,
+    "sutunlar": [
+      {
+        "sutun": "itemtypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün türü kodu (1: Ticari Mal, 2: Hammadde vb.)"
+      },
+      {
+        "sutun": "itemcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün stok kodu (Benzersiz ürün koda karşılık gelir)"
+      },
+      {
+        "sutun": "itemdimtypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün boyut/boyutlandırma türü kodu"
+      },
+      {
+        "sutun": "producttypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün tipi kodu"
+      },
+      {
+        "sutun": "producthierarchyid",
+        "tip": "integer",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün hiyerarşi kural kimliği"
+      },
+      {
+        "sutun": "unitofmeasurecode1",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Birincil ölçü birimi (Örn: AD, KG, MT)"
+      },
+      {
+        "sutun": "unitofmeasurecode2",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İkincil ölçü birimi"
+      },
+      {
+        "sutun": "unitconvertrate",
+        "tip": "real",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Birim çevrim oranı"
+      },
+      {
+        "sutun": "unitconvertratenotfixed",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Birim çevrim oranı sabit değil mi?"
+      },
+      {
+        "sutun": "useroll",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Top/Rulo takibi yapılıyor mu?"
+      },
+      {
+        "sutun": "usebatch",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Parti/Lot takibi yapılıyor mu?"
+      },
+      {
+        "sutun": "useinternet",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İnternet/E-Ticaret satışına açık mı?"
+      },
+      {
+        "sutun": "usepos",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "POS/Kasa satışına açık mı?"
+      },
+      {
+        "sutun": "usestore",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Mağaza satışına açık mı?"
+      },
+      {
+        "sutun": "enablepartnercompanies",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ortak şirketlerin kullanımına açık mı?"
+      },
+      {
+        "sutun": "usemanufacturing",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Üretimde kullanılır mı?"
+      },
+      {
+        "sutun": "useserialnumber",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Seri numarası takibi yapılsın mı?"
+      },
+      {
+        "sutun": "generateserialnumber",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Seri numarası otomatik üretilsin mi?"
+      },
+      {
+        "sutun": "generateopticaldatamatrixcode",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Karekod/DataMatrix otomatik üretilsin mi?"
+      },
+      {
+        "sutun": "byweight",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ağırlık ile satılan ürün mü?"
+      },
+      {
+        "sutun": "supplyperiod",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Tedarik süresi (gün)"
+      },
+      {
+        "sutun": "guaranteeperiod",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Garanti süresi (ay)"
+      },
+      {
+        "sutun": "shelflife",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Raf ömrü (gün)"
+      },
+      {
+        "sutun": "orderleadtime",
+        "tip": "integer",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Sipariş teslim süresi"
+      },
+      {
+        "sutun": "itemaccountgrcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün muhasebe grubu kodu"
+      },
+      {
+        "sutun": "itemtaxgrcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün KDV/Vergi grubu kodu"
+      },
+      {
+        "sutun": "itempaymentplangrcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün ödeme planı grubu kodu"
+      },
+      {
+        "sutun": "itemdiscountgrcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün iskonto grubu kodu"
+      },
+      {
+        "sutun": "itemvendorgrcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün tedarikçi grubu kodu"
+      },
+      {
+        "sutun": "promotiongroupcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Promosyon grubu kodu"
+      },
+      {
+        "sutun": "promotiongroupcode2",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İkincil promosyon grubu kodu"
+      },
+      {
+        "sutun": "productcollectiongrcode",
+        "tip": "integer",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün koleksiyon grubu kimliği"
+      },
+      {
+        "sutun": "storepricelevelcode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Mağaza fiyat seviyesi kodu"
+      },
+      {
+        "sutun": "perceptionoffashioncode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Moda algısı kodu"
+      },
+      {
+        "sutun": "commercialrolecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ticari rol kodu"
+      },
+      {
+        "sutun": "storecapacitylevelcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Mağaza kapasite seviyesi kodu"
+      },
+      {
+        "sutun": "customstariffnumbercode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Gümrük tarife istatistik pozisyon (GTİP) kodu"
+      },
+      {
+        "sutun": "isfixedexpense",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Sabit gider kalemi mi?"
+      },
+      {
+        "sutun": "bomentitycode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün reçetesi (BOM) varlık kodu"
+      },
+      {
+        "sutun": "maxcreditcardinstallmentcount",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Maksimum kredi kartı taksit sayısı"
+      },
+      {
+        "sutun": "igacommissiongroup",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İGA komisyon grubu"
+      },
+      {
+        "sutun": "unifreecommissiongroup",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Unifree komisyon grubu"
+      },
+      {
+        "sutun": "customsproductgroupcode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Gümrük ürün grubu kodu"
+      },
+      {
+        "sutun": "companycode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Şirket kodu"
+      },
+      {
+        "sutun": "isblocked",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün engelli/pasif mi?"
+      },
+      {
+        "sutun": "islocked",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün kilitli mi?"
+      },
+      {
+        "sutun": "lockeddate",
+        "tip": "date",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kilitlenme tarihi"
+      },
+      {
+        "sutun": "issalesorderclosed",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Satış siparişine kapalı mı?"
+      },
+      {
+        "sutun": "isstoreorderclosed",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Mağaza siparişine kapalı mı?"
+      },
+      {
+        "sutun": "ispurchaseorderclosed",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Satın alma siparişine kapalı mı?"
+      },
+      {
+        "sutun": "issubsequentdeliveryforr",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Perakende takipli teslimata kapalı mı?"
+      },
+      {
+        "sutun": "issubsequentdeliveryforri",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Toptan takipli teslimata kapalı mı?"
+      },
+      {
+        "sutun": "isutsdeclarateditem",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "ÜTS (Ürün Takip Sistemi) bildirimli ürün mü?"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      },
+      {
+        "sutun": "eraid",
+        "tip": "uuid",
+        "null_olabilir_mi": "YES",
+        "aciklama": "ERA entegrasyon kimliği"
+      },
+      {
+        "sutun": "eraupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "ERA güncelleme tarihi"
+      },
+      {
+        "sutun": "isitsdeclarateditem",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İTS (İlaç Takip Sistemi) bildirimli ürün mü?"
+      }
+    ]
+  },
+  "cditemattributedesc": {
+    "aciklama": "Ürün öznitelikleri (sezon, kumaş, beden grubu vb.) tanım tablosu.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "itemtypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün türü kodu"
+      },
+      {
+        "sutun": "attributetypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Öznitelik tipi kodu (1: Kategori, 2: Sezon vb.)"
+      },
+      {
+        "sutun": "attributecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Öznitelik kodu"
+      },
+      {
+        "sutun": "langcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Dil kodu"
+      },
+      {
+        "sutun": "attributedescription",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Öznitelik adı / açıklaması"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "cditemdesc": {
+    "aciklama": "Ürün isimlerinin ve Türkçe tanımlarının tutulduğu KRİTİK tablo. Ürün adı aramaları bu tablodan yapılır.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "itemtypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün tür kodu (cditem ile JOIN edilir)"
+      },
+      {
+        "sutun": "itemcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün stok kodu (cditem ile JOIN edilir)"
+      },
+      {
+        "sutun": "langcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Dil kodu (Örn: TR)"
+      },
+      {
+        "sutun": "itemdescription",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün Adı / Tanımı (Ürün aramalarında ILIKE ile sorgulanan kolon)"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "cdoffice": {
+    "aciklama": "Ofis / Şube kodları ana tablosu.",
+    "kayit_sayisi": 1,
+    "sutunlar": [
+      {
+        "sutun": "officecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ofis/Şube kural kodu (Örn: M01, OF01)"
+      },
+      {
+        "sutun": "companycode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Şirket kodu"
+      },
+      {
+        "sutun": "isexecutiveoffice",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Genel merkez / Yönetim ofisi mi?"
+      },
+      {
+        "sutun": "isblocked",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ofis engelli/pasif mi?"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "cdofficedesc": {
+    "aciklama": "Ofis / Şube isimlerinin tutulduğu tablo.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "officecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ofis kodu"
+      },
+      {
+        "sutun": "langcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Dil kodu"
+      },
+      {
+        "sutun": "officedescription",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ofis / Şube adı (Örn: Merkez Ofis, Kadıköy Şubesi)"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "cdpaymentplan": {
+    "aciklama": "Ödeme planı (taksit oranları, vade günleri) ana tablosu.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "paymentplancode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ödeme planı kodu"
+      },
+      {
+        "sutun": "paymentpercentage",
+        "tip": "real",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ödeme yüzdesi"
+      },
+      {
+        "sutun": "installmentcount",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Taksit sayısı"
+      },
+      {
+        "sutun": "forcreditcardplan",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kredi kartı planı için mi?"
+      },
+      {
+        "sutun": "duedateformulacode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Vade formülü kodu"
+      },
+      {
+        "sutun": "duedate",
+        "tip": "date",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Sabit vade tarihi"
+      },
+      {
+        "sutun": "isblocked",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Plan engelli/pasif mi?"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      },
+      {
+        "sutun": "usedeviceintegrationinstallments",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cihaz entegrasyon taksitleri kullanılsın mı?"
+      },
+      {
+        "sutun": "availableinstallments",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kullanılabilir taksitler"
+      },
+      {
+        "sutun": "likecashinstallments",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Peşin gibi taksit seçenekleri"
+      },
+      {
+        "sutun": "adddownpaymenttopaymentplaninstallment",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Peşinatı taksit planına ekle"
+      }
+    ]
+  },
+  "cdpaymentplandesc": {
+    "aciklama": "Ödeme planı isimlerinin ve açıklamalarının tutulduğu tablo.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "paymentplancode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ödeme planı kodu"
+      },
+      {
+        "sutun": "langcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Dil kodu"
+      },
+      {
+        "sutun": "paymentplandescription",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ödeme planı adı (Örn: Peşin, 3 Taksit, 30 Gün Vade)"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "cdpricegroup": {
+    "aciklama": "Fiyat grubu tanımları (varsayılan döviz, KDV dahil/hariç kuralı) ana tablosu.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "pricegroupcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Fiyat grubu kodu"
+      },
+      {
+        "sutun": "defaultcurrencycode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Varsayılan para birimi kodu (TRY, USD, EUR)"
+      },
+      {
+        "sutun": "istaxincluded",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Fiyatlara KDV dahil mi? (True: Dahil, False: Hariç)"
+      },
+      {
+        "sutun": "isblocked",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Fiyat grubu engelli/pasif mi?"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "cdpricegroupdesc": {
+    "aciklama": "Fiyat grubu isimlerinin tutulduğu tablo.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "pricegroupcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Fiyat grubu kodu"
+      },
+      {
+        "sutun": "langcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Dil kodu"
+      },
+      {
+        "sutun": "pricegroupdescription",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Fiyat grubu adı (Örn: Perakende Liste, Toptan Liste, VIP Liste)"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "cdsalesperson": {
+    "aciklama": "Satış Elemanı / Plasiyer / Mağaza Çalışanı ana tablosu.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "salespersoncode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Satış elemanı / Plasiyer kodu"
+      },
+      {
+        "sutun": "firstname",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Satış elemanı adı"
+      },
+      {
+        "sutun": "lastname",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Satış elemanı soyadı"
+      },
+      {
+        "sutun": "firstlastname",
+        "tip": "character varying",
+        "null_olabilir_mi": "YES",
+        "aciklama": "Satış elemanı Ad Soyad birleşik metni"
+      },
+      {
+        "sutun": "email",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "E-posta adresi"
+      },
+      {
+        "sutun": "signoff",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İşten ayrıldı / Pasif mi?"
+      },
+      {
+        "sutun": "salespersonteamcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Bağlı olduğu satış takımı kodu"
+      },
+      {
+        "sutun": "salespersontypecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Satış elemanı tipi kuralı"
+      },
+      {
+        "sutun": "issalespersonteamleader",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Satış ekibi lideri mi?"
+      },
+      {
+        "sutun": "isworkonwholesale",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Toptan satışta çalışıyor mu?"
+      },
+      {
+        "sutun": "isworkonretail",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Perakende satışta çalışıyor mu?"
+      },
+      {
+        "sutun": "dailysalesincentiverate",
+        "tip": "real",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Günlük satış prim oranı"
+      },
+      {
+        "sutun": "weekendsalesincentiverate",
+        "tip": "real",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Hafta sonu satış prim oranı"
+      },
+      {
+        "sutun": "extrasalesincentiverate1",
+        "tip": "real",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ek satış prim oranı 1"
+      },
+      {
+        "sutun": "extrasalesincentiverate2",
+        "tip": "real",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ek satış prim oranı 2"
+      },
+      {
+        "sutun": "extrasalesincentiverate3",
+        "tip": "real",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ek satış prim oranı 3"
+      },
+      {
+        "sutun": "officecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Bağlı olduğu ofis kuralı"
+      },
+      {
+        "sutun": "storetypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Mağaza tipi kodu"
+      },
+      {
+        "sutun": "storecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Çalıştığı mağaza kodu"
+      },
+      {
+        "sutun": "employeetypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Personel tipi kodu"
+      },
+      {
+        "sutun": "employeecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Personel sicil kodu"
+      },
+      {
+        "sutun": "isblocked",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Personel engelli/pasif mi?"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "cdstate": {
+    "aciklama": "Eyalet / Bölge kodlarının tutulduğu tablo.",
+    "kayit_sayisi": 1,
+    "sutunlar": [
+      {
+        "sutun": "statecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Eyalet/Bölge kodu"
+      },
+      {
+        "sutun": "countrycode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Bağlı olduğu ülke kodu"
+      },
+      {
+        "sutun": "isblocked",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Bölge engelli/pasif mi?"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "cdstatedesc": {
+    "aciklama": "Eyalet / Bölge isimlerinin tutulduğu tablo.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "statecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Eyalet/Bölge kodu"
+      },
+      {
+        "sutun": "langcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Dil kodu"
+      },
+      {
+        "sutun": "statedescription",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Eyalet / Bölge adı"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "cdwarehouse": {
+    "aciklama": "Depolar ana tablosu. Şirketin fiziksel/mantıksal depolarının kodlarını ve özelliklerini tutar.",
+    "kayit_sayisi": 1,
+    "sutunlar": [
+      {
+        "sutun": "warehousecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Depo kodu (Örn: D01, WH01)"
+      },
+      {
+        "sutun": "warehouseownercode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Depo sahibi kodu"
+      },
+      {
+        "sutun": "warehousetypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Depo türü kodu (1: Ana Depo, 2: Mağaza Deposu vb.)"
+      },
+      {
+        "sutun": "warehousecategorycode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Depo kategorisi kodu"
+      },
+      {
+        "sutun": "officecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Bağlı olduğu ofis kodu"
+      },
+      {
+        "sutun": "curracctypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Bağlı cari tipi kodu"
+      },
+      {
+        "sutun": "curracccode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Bağlı cari hesap kodu"
+      },
+      {
+        "sutun": "subcurraccid",
+        "tip": "uuid",
+        "null_olabilir_mi": "YES",
+        "aciklama": "Alt cari hesabı benzersiz kimliği"
+      },
+      {
+        "sutun": "permitnegativestock",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Eksi (negatif) stoğa izin verilsin mi?"
+      },
+      {
+        "sutun": "warnnegativestock",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Eksi stokta uyarı verilsin mi?"
+      },
+      {
+        "sutun": "controlstocklevel",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Stok seviye kontrolü yapılsın mı?"
+      },
+      {
+        "sutun": "warnstocklevelrate",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Stok seviye oranında uyarı verilsin mi?"
+      },
+      {
+        "sutun": "totalarea",
+        "tip": "real",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Toplam alan (m2)"
+      },
+      {
+        "sutun": "warehousewidth",
+        "tip": "real",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Depo genişliği"
+      },
+      {
+        "sutun": "warehouselength",
+        "tip": "real",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Depo uzunluğu"
+      },
+      {
+        "sutun": "warehouseheight",
+        "tip": "real",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Depo yüksekliği"
+      },
+      {
+        "sutun": "urnaddress",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "URN adresi"
+      },
+      {
+        "sutun": "usesection",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Depo raf/reyon (sektör) takibi kullanılsın mı?"
+      },
+      {
+        "sutun": "permitretailsubsequentdelivery",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Perakende takipli teslimata izin verilsin mi?"
+      },
+      {
+        "sutun": "isdefault",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Varsayılan depo mu?"
+      },
+      {
+        "sutun": "isblocked",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Depo engelli/pasif mi?"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      },
+      {
+        "sutun": "eshipmenturnaddress",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "E-İrsaliye URN adresi"
+      }
+    ]
+  },
+  "cdwarehousedesc": {
+    "aciklama": "Depo isimlerinin ve Türkçe tanımlarının tutulduğu KRİTİK tanım tablosu. Depo adı aramalarında kullanılır.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "warehousecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Depo kodu (cdwarehouse ile JOIN edilir)"
+      },
+      {
+        "sutun": "langcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Dil kodu (Örn: TR)"
+      },
+      {
+        "sutun": "warehousedescription",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Depo Adı / Tanımı (Depo adı aramalarında ILIKE ile sorgulanan kolon)"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "dfmonthlyturnovertarget": {
+    "aciklama": "Mağaza ve şubelerin aylık ciro hedefleri tablosu.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "companycode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Şirket kodu"
+      },
+      {
+        "sutun": "officecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ofis kodu"
+      },
+      {
+        "sutun": "storetypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Mağaza tipi kodu"
+      },
+      {
+        "sutun": "storecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Mağaza kodu"
+      },
+      {
+        "sutun": "turnovertargettypecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ciro hedef tipi kodu"
+      },
+      {
+        "sutun": "validyear",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Hedef yılı (Örn: 2026)"
+      },
+      {
+        "sutun": "validmonth",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Hedef ayı (1-12)"
+      },
+      {
+        "sutun": "currencycode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Para birimi kodu"
+      },
+      {
+        "sutun": "turnovertarget",
+        "tip": "numeric",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Hedeflenen ciro tutarı"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "dfstoretotaldiscountauthority": {
+    "aciklama": "Mağaza toplam iskonto yetkileri ve şifre kuralları tablosu.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "storecurracccode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Mağaza cari hesap kodu"
+      },
+      {
+        "sutun": "discountreasoncode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İskonto nedeni kodu"
+      },
+      {
+        "sutun": "totalmaxdiscountrate",
+        "tip": "real",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Maksimum uygulanabilecek iskonto oranı (%)"
+      },
+      {
+        "sutun": "authoritymethod",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Yetkilendirme yöntemi kuralı"
+      },
+      {
+        "sutun": "discountpassword",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İskonto yetki şifresi"
+      },
+      {
+        "sutun": "phonenumberforsms",
+        "tip": "character",
+        "null_olabilir_mi": "NO",
+        "aciklama": "SMS onay telefon numarası"
+      },
+      {
+        "sutun": "contactfirstlastname",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Yetkili Ad Soyad"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "pramountrulebracket": {
+    "aciklama": "Tutar kurallarına göre kademeli indirim/puan dilimleri tablosu.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "amountrulecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Tutar kuralı kodu"
+      },
+      {
+        "sutun": "minamountbracket",
+        "tip": "numeric",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Minimum tutar eşiği/dilimi"
+      },
+      {
+        "sutun": "discountrate",
+        "tip": "real",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Uygulanacak iskonto oranı"
+      },
+      {
+        "sutun": "discountamount",
+        "tip": "numeric",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Uygulanacak iskonto tutarı"
+      },
+      {
+        "sutun": "point",
+        "tip": "numeric",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kazanılacak puan miktarı"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "prcurracccommunication": {
+    "aciklama": "Cari hesap e-posta, telefon ve iletişim adresleri tablosu.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "communicationid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İletişim kaydı benzersiz kimliği"
+      },
+      {
+        "sutun": "curracctypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cari tipi kodu"
+      },
+      {
+        "sutun": "curracccode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cari hesap kodu"
+      },
+      {
+        "sutun": "subcurraccid",
+        "tip": "uuid",
+        "null_olabilir_mi": "YES",
+        "aciklama": "Alt cari hesabı benzersiz kimliği"
+      },
+      {
+        "sutun": "contactid",
+        "tip": "uuid",
+        "null_olabilir_mi": "YES",
+        "aciklama": "İlgili kişi benzersiz kimliği"
+      },
+      {
+        "sutun": "communicationtypecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İletişim türü kodu (Örn: E-Posta, GSM, Sabit Tel)"
+      },
+      {
+        "sutun": "commaddress",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İletişim adresi / Telefon numarası / E-posta"
+      },
+      {
+        "sutun": "cansendadvert",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ticari bildirim/reklam gönderilebilir mi?"
+      },
+      {
+        "sutun": "formnumber",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Form numarası"
+      },
+      {
+        "sutun": "isconfirmed",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İletişim adresi doğrulanmış mı?"
+      },
+      {
+        "sutun": "isblocked",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt engelli/pasif mi?"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "eraid",
+        "tip": "uuid",
+        "null_olabilir_mi": "YES",
+        "aciklama": "ERA kimliği"
+      },
+      {
+        "sutun": "eraupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "ERA güncelleme tarihi"
+      }
+    ]
+  },
+  "prcurraccpersonalinfo": {
+    "aciklama": "Bireysel carilerin / müşterilerin kişisel (doğum tarihi, cinsiyet, ehliyet vb.) detay bilgileri tablosu.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "personalinfoid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kişisel bilgi kaydı kimliği"
+      },
+      {
+        "sutun": "curracctypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cari tipi kodu"
+      },
+      {
+        "sutun": "curracccode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cari hesap kodu"
+      },
+      {
+        "sutun": "contactid",
+        "tip": "uuid",
+        "null_olabilir_mi": "YES",
+        "aciklama": "İlgili kişi kimliği"
+      },
+      {
+        "sutun": "gendercode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cinsiyet kodu (1: Erkek, 2: Kadın)"
+      },
+      {
+        "sutun": "ismarried",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Evli mi?"
+      },
+      {
+        "sutun": "marrieddate",
+        "tip": "date",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Evlilik tarihi"
+      },
+      {
+        "sutun": "birthdate",
+        "tip": "date",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Doğum tarihi"
+      },
+      {
+        "sutun": "birthplace",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Doğum yeri"
+      },
+      {
+        "sutun": "nationality",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Uyruk / Vatandaşlık"
+      },
+      {
+        "sutun": "passportnum",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Pasaport numarası"
+      },
+      {
+        "sutun": "passportissuedate",
+        "tip": "date",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Pasaport veriliş tarihi"
+      },
+      {
+        "sutun": "identitycardnum",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Nüfus cüzdanı/TC Kimlik seri no"
+      },
+      {
+        "sutun": "mothername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Anne adı"
+      },
+      {
+        "sutun": "fathername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Baba adı"
+      },
+      {
+        "sutun": "registeredcitycode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Nüfusa kayıtlı olduğu şehir kodu"
+      },
+      {
+        "sutun": "registereddistrictcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Nüfusa kayıtlı olduğu ilçe kodu"
+      },
+      {
+        "sutun": "registeredtown",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Nüfusa kayıtlı olduğu mahalle/köy"
+      },
+      {
+        "sutun": "registeredfilenum",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cilt no"
+      },
+      {
+        "sutun": "registeredfamilynum",
+        "tip": "integer",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Aile sıra no"
+      },
+      {
+        "sutun": "registerednum",
+        "tip": "integer",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Birey sıra no"
+      },
+      {
+        "sutun": "registeredrecordnum",
+        "tip": "integer",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kütük kayıt no"
+      },
+      {
+        "sutun": "maidenname",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kızlık soyadı"
+      },
+      {
+        "sutun": "sgkrecourselastname",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "SGK rücu soyadı"
+      },
+      {
+        "sutun": "drivinglicencetype",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Sürücü belgesi sınıfı"
+      },
+      {
+        "sutun": "drivinglicencetypenum",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Sürücü belgesi numarası"
+      },
+      {
+        "sutun": "currencycode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Gelir para birimi"
+      },
+      {
+        "sutun": "monthlyincome",
+        "tip": "numeric",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Aylık gelir tutarı"
+      },
+      {
+        "sutun": "socialinsurancenumber",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Sosyal güvenlik (SGK) numarası"
+      },
+      {
+        "sutun": "issmoker",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Sigara kullanıyor mu?"
+      },
+      {
+        "sutun": "handicaptypecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Engellilik durumu kodu"
+      },
+      {
+        "sutun": "recidivisttypecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Eski hükümlü durum kodu"
+      },
+      {
+        "sutun": "maladytypecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kronik rahatsızlık tür kodu"
+      },
+      {
+        "sutun": "bloodtypecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kan grubu kodu"
+      },
+      {
+        "sutun": "militaryservicestatuscode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Askerlik durum kodu"
+      },
+      {
+        "sutun": "militaryservicefinisheddate",
+        "tip": "date",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Askerlik terhis tarihi"
+      },
+      {
+        "sutun": "militaryexcusereason",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Askerlik muafiyet sebebi"
+      },
+      {
+        "sutun": "militaryservicedelayyear",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Askerlik tecil yılı"
+      },
+      {
+        "sutun": "primaryschool",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Mezun olunan ilkokul"
+      },
+      {
+        "sutun": "primaryschoolfinisheddate",
+        "tip": "date",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İlkokul mezuniyet tarihi"
+      },
+      {
+        "sutun": "highschool",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Mezun olunan lise"
+      },
+      {
+        "sutun": "highschoolfinisheddate",
+        "tip": "date",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Lise mezuniyet tarihi"
+      },
+      {
+        "sutun": "avaibletoworkonassignmentabroad",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Yurtdışı görevine uygun mu?"
+      },
+      {
+        "sutun": "avaibletotravelforthebusiness",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Seyahat engeli var mı?"
+      },
+      {
+        "sutun": "benefitbyagi",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "AGİ'den faydalanıyor mu?"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "iseducationinprogress",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Öğrenimi devam ediyor mu?"
+      },
+      {
+        "sutun": "educationstatuscode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Eğitim durum kodu (İlkokul, Lise, Lisans vb.)"
+      }
+    ]
+  },
+  "prcurraccpostaladdress": {
+    "aciklama": "Cari hesapların açık adres, posta adresi, bina ve il/ilçe konum detayları tablosu.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "postaladdressid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Posta adresi kimliği"
+      },
+      {
+        "sutun": "curracctypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cari tipi kodu"
+      },
+      {
+        "sutun": "curracccode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Cari hesap kodu"
+      },
+      {
+        "sutun": "subcurraccid",
+        "tip": "uuid",
+        "null_olabilir_mi": "YES",
+        "aciklama": "Alt cari hesabı kimliği"
+      },
+      {
+        "sutun": "contactid",
+        "tip": "uuid",
+        "null_olabilir_mi": "YES",
+        "aciklama": "İlgili kişi kimliği"
+      },
+      {
+        "sutun": "addresstypecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Adres tipi (1: Fatura Adresi, 2: Sevkiyat Adresi vb.)"
+      },
+      {
+        "sutun": "addressid",
+        "tip": "bigint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Adres sıra id"
+      },
+      {
+        "sutun": "address",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Tam açık adres metni"
+      },
+      {
+        "sutun": "sitename",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Site/Kompleks adı"
+      },
+      {
+        "sutun": "buildingname",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Bina/Blok adı"
+      },
+      {
+        "sutun": "buildingnum",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Bina kapı numarası"
+      },
+      {
+        "sutun": "floornum",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kat numarası"
+      },
+      {
+        "sutun": "doornum",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Daire/İç kapı numarası"
+      },
+      {
+        "sutun": "quartercode",
+        "tip": "integer",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Mahalle kural koda karşılık gelir"
+      },
+      {
+        "sutun": "quartername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Mahalle adı"
+      },
+      {
+        "sutun": "boulevard",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Bulvar adı"
+      },
+      {
+        "sutun": "streetcode",
+        "tip": "integer",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Sokak/Cadde kural koda karşılık gelir"
+      },
+      {
+        "sutun": "street",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Sokak/Cadde adı"
+      },
+      {
+        "sutun": "road",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Yol adı"
+      },
+      {
+        "sutun": "countrycode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ülke kodu"
+      },
+      {
+        "sutun": "statecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Bölge/Eyalet kodu"
+      },
+      {
+        "sutun": "citycode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Şehir/İl kodu"
+      },
+      {
+        "sutun": "districtcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İlçe kodu"
+      },
+      {
+        "sutun": "zipcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Posta kodu"
+      },
+      {
+        "sutun": "drivingdirections",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Adres tarifi / Yol tarifi"
+      },
+      {
+        "sutun": "taxofficecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Vergi dairesi kodu"
+      },
+      {
+        "sutun": "taxnumber",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Vergi numarası"
+      },
+      {
+        "sutun": "isblocked",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Adres engelli/pasif mi?"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "eraid",
+        "tip": "uuid",
+        "null_olabilir_mi": "YES",
+        "aciklama": "ERA kimliği"
+      },
+      {
+        "sutun": "eraupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "ERA güncelleme tarihi"
+      }
+    ]
+  },
+  "pritembarcode": {
+    "aciklama": "Ürün barkodları tablosu. Ürünün barkod, renk, boyut ve birim bazlı eşleşmesini tutar.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "barcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün Barkodu (Sadece barkod sorulduğunda bu tabloya JOIN atılır)"
+      },
+      {
+        "sutun": "barcodetypecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Barkod tipi (EAN13, CODE128 vb.)"
+      },
+      {
+        "sutun": "itemtypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün türü kodu"
+      },
+      {
+        "sutun": "itemcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün stok kodu"
+      },
+      {
+        "sutun": "colorcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Renk kodu"
+      },
+      {
+        "sutun": "itemdim1code",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "1. Boyut kodu (Örn: Beden/Numara)"
+      },
+      {
+        "sutun": "itemdim2code",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "2. Boyut kodu"
+      },
+      {
+        "sutun": "itemdim3code",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "3. Boyut kodu"
+      },
+      {
+        "sutun": "unitofmeasurecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Barkodun geçerli olduğu ölçü birimi"
+      },
+      {
+        "sutun": "qty",
+        "tip": "double precision",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Barkod katsayısı / Miktar çarpanı"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      },
+      {
+        "sutun": "eraid",
+        "tip": "uuid",
+        "null_olabilir_mi": "YES",
+        "aciklama": "ERA kimliği"
+      },
+      {
+        "sutun": "eraupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "ERA güncelleme tarihi"
+      }
+    ]
+  },
+  "pritembaseprice": {
+    "aciklama": "Ürün baz/liste fiyatları tablosu. Ürünün fiyatını, sezonunu ve para birimini tutar.",
+    "kayit_sayisi": 0,
+    "sutunlar": [
+      {
+        "sutun": "itemtypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün türü kodu"
+      },
+      {
+        "sutun": "itemcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün stok kodu"
+      },
+      {
+        "sutun": "countrycode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Fiyatın geçerli olduğu ülke kodu"
+      },
+      {
+        "sutun": "seasoncode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Sezon kodu (Örn: 2026SS, 2026FW)"
+      },
+      {
+        "sutun": "basepricecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Baz fiyat tipi kodu"
+      },
+      {
+        "sutun": "pricedate",
+        "tip": "date",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Fiyatın geçerlilik tarihi"
+      },
+      {
+        "sutun": "currencycode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Fiyat para birimi (TRY, USD, EUR)"
+      },
+      {
+        "sutun": "price",
+        "tip": "numeric",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün Fiyat Tutarı (Sadece fiyat sorulduğunda bu tabloya JOIN atılır)"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      }
+    ]
+  },
+  "pritemvariant": {
+    "aciklama": "Ürün varyantları (renk, beden, boyut kombinasyonları) tablosu.",
+    "kayit_sayisi": 28,
+    "sutunlar": [
+      {
+        "sutun": "itemtypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün türü kodu"
+      },
+      {
+        "sutun": "itemcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün stok kodu"
+      },
+      {
+        "sutun": "colorcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Varyant renk kodu"
+      },
+      {
+        "sutun": "itemdim1code",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Varyant 1. Boyut kuralı (Örn: Beden - S, M, L, XL)"
+      },
+      {
+        "sutun": "itemdim2code",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Varyant 2. Boyut kuralı (Örn: Boy/Uzunluk)"
+      },
+      {
+        "sutun": "itemdim3code",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Varyant 3. Boyut kuralı"
+      },
+      {
+        "sutun": "plu",
+        "tip": "bigint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "PLU numarası"
+      },
+      {
+        "sutun": "useinternet",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İnternette satışta mı?"
+      },
+      {
+        "sutun": "issalesorderclosed",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Satış siparişine kapalı mı?"
+      },
+      {
+        "sutun": "isstoreorderclosed",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Mağaza siparişine kapalı mı?"
+      },
+      {
+        "sutun": "ispurchaseorderclosed",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Satın alma siparişine kapalı mı?"
+      },
+      {
+        "sutun": "islocked",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Varyant kilitli mi?"
+      },
+      {
+        "sutun": "isblocked",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Varyant engelli/pasif mi?"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "rowguid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Benzersiz kayıt kimliği"
+      },
+      {
+        "sutun": "eraid",
+        "tip": "uuid",
+        "null_olabilir_mi": "YES",
+        "aciklama": "ERA kimliği"
+      },
+      {
+        "sutun": "eraupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "ERA güncelleme tarihi"
+      }
+    ]
+  },
+  "trstock": {
+    "aciklama": "TÜM ENVANTER / STOK HAREKETLERİ, SATIŞLAR VE ALIŞLARIN TUTULDUĞU EN KRİTİK İŞLEM TABLOSU. Ciro, Satış Miktarı, Maliyet ve Stok Miktarı hesaplamalarında zorunludur.",
+    "kayit_sayisi": 50,
+    "sutunlar": [
+      {
+        "sutun": "stockid",
+        "tip": "uuid",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Stok hareket benzersiz kimliği"
+      },
+      {
+        "sutun": "transtypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "HAREKET TİPİ KODU (KRİTİK! 1: Satış/Çıkış Hasılatı, 2: Alış/Giriş Maliyeti)"
+      },
+      {
+        "sutun": "processcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İşlem kodu (Fatura, İrsaliye vb.)"
+      },
+      {
+        "sutun": "innerprocesscode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İç işlem kodu"
+      },
+      {
+        "sutun": "isreturn",
+        "tip": "boolean",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İade hareketi mi? (True: İade)"
+      },
+      {
+        "sutun": "documentdate",
+        "tip": "date",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Belge/Fatura/İrsaliye tarihi"
+      },
+      {
+        "sutun": "documenttime",
+        "tip": "time without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Belge saati"
+      },
+      {
+        "sutun": "documentnumber",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Belge/Fatura numarası"
+      },
+      {
+        "sutun": "operationdate",
+        "tip": "date",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Operasyon/Fiş kayıt tarihi"
+      },
+      {
+        "sutun": "operationtime",
+        "tip": "time without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Operasyon saati"
+      },
+      {
+        "sutun": "itemtypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün türü kodu"
+      },
+      {
+        "sutun": "itemcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün stok kodu (cditem ile JOIN edilir)"
+      },
+      {
+        "sutun": "colorcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Ürün renk kodu"
+      },
+      {
+        "sutun": "itemdim1code",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "1. Boyut kural kodu (Beden)"
+      },
+      {
+        "sutun": "itemdim2code",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "2. Boyut kural kodu"
+      },
+      {
+        "sutun": "itemdim3code",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "3. Boyut kural kodu"
+      },
+      {
+        "sutun": "batchcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "YES",
+        "aciklama": "Parti/Lot numarası"
+      },
+      {
+        "sutun": "curracctypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İşlem yapılan cari hesap türü kodu"
+      },
+      {
+        "sutun": "curracccode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İşlem yapılan cari hesap kodu (cdcurracc / cdcurraccdesc ile JOIN edilir)"
+      },
+      {
+        "sutun": "subcurraccid",
+        "tip": "uuid",
+        "null_olabilir_mi": "YES",
+        "aciklama": "Alt cari hesabı kimliği"
+      },
+      {
+        "sutun": "companycode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Şirket kodu"
+      },
+      {
+        "sutun": "officecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İşlemin gerçekleştiği ofis/şube kodu"
+      },
+      {
+        "sutun": "storetypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Mağaza tipi kodu"
+      },
+      {
+        "sutun": "storecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Mağaza kodu"
+      },
+      {
+        "sutun": "warehousecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Depo kodu (cdwarehouse / cdwarehousedesc ile JOIN edilir)"
+      },
+      {
+        "sutun": "sectioncode",
+        "tip": "character varying",
+        "null_olabilir_mi": "YES",
+        "aciklama": "Depo raf/reyon/sektör kodu"
+      },
+      {
+        "sutun": "in_qty1",
+        "tip": "double precision",
+        "null_olabilir_mi": "NO",
+        "aciklama": "GİRİŞ / ALIŞ MİKTARI (Alış ve stok giriş miktarı hesaplarında zorunludur)"
+      },
+      {
+        "sutun": "in_qty2",
+        "tip": "double precision",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İkincil birim cinsinden giriş miktarı"
+      },
+      {
+        "sutun": "out_qty1",
+        "tip": "double precision",
+        "null_olabilir_mi": "NO",
+        "aciklama": "ÇIKIŞ / SATIŞ MİKTARI (Satış ve ciro miktarı hesaplarında SUM(out_qty1) olarak zorunludur)"
+      },
+      {
+        "sutun": "out_qty2",
+        "tip": "double precision",
+        "null_olabilir_mi": "NO",
+        "aciklama": "İkincil birim cinsinden çıkış miktarı"
+      },
+      {
+        "sutun": "fromofficecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Çıkış yapılan kaynak ofis kodu (Transferler için)"
+      },
+      {
+        "sutun": "fromstoretypecode",
+        "tip": "smallint",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Çıkış yapılan kaynak mağaza tipi"
+      },
+      {
+        "sutun": "fromstorecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Çıkış yapılan kaynak mağaza kodu"
+      },
+      {
+        "sutun": "fromwarehousecode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Çıkış yapılan kaynak depo kodu"
+      },
+      {
+        "sutun": "linedescription",
+        "tip": "text",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Hareket satır açıklaması"
+      },
+      {
+        "sutun": "manufacturedate",
+        "tip": "date",
+        "null_olabilir_mi": "YES",
+        "aciklama": "Üretim tarihi"
+      },
+      {
+        "sutun": "localcurrencycode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Lokal para birimi (Örn: TRY)"
+      },
+      {
+        "sutun": "doccurrencycode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Belge para birimi"
+      },
+      {
+        "sutun": "applicationcode",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt atan uygulama kural kodu"
+      },
+      {
+        "sutun": "applicationid",
+        "tip": "uuid",
+        "null_olabilir_mi": "YES",
+        "aciklama": "Uygulama kayıt kimliği"
+      },
+      {
+        "sutun": "createdusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kaydı oluşturan kullanıcı"
+      },
+      {
+        "sutun": "createddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Kayıt oluşturulma tarihi"
+      },
+      {
+        "sutun": "lastupdatedusername",
+        "tip": "character varying",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleyen kullanıcı"
+      },
+      {
+        "sutun": "lastupdateddate",
+        "tip": "timestamp without time zone",
+        "null_olabilir_mi": "NO",
+        "aciklama": "Son güncelleme tarihi"
+      },
+      {
+        "sutun": "expirydate",
+        "tip": "date",
+        "null_olabilir_mi": "YES",
+        "aciklama": "Son kullanma tarihi / Son Tüketim Tarihi (STT)"
+      }
+    ]
+  }
+}
