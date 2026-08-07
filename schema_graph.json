@@ -1,0 +1,125 @@
+{
+  "trstock": [
+    "cditem",
+    "cdcurracc",
+    "cdwarehouse",
+    "cdoffice",
+    "pritemvariant"
+  ],
+  "cditem": [
+    "cditemdesc",
+    "pritemvariant",
+    "pritembarcode",
+    "pritembaseprice",
+    "cditemattributedesc"
+  ],
+  "cditemdesc": [
+    "cditem"
+  ],
+  "pritemvariant": [
+    "cditem",
+    "cdcolordesc"
+  ],
+  "cdcolordesc": [
+    "pritemvariant"
+  ],
+  "pritembarcode": [
+    "cditem",
+    "pritemvariant"
+  ],
+  "pritembaseprice": [
+    "cditem"
+  ],
+  "cditemattributedesc": [
+    "cditem"
+  ],
+  "cdcurracc": [
+    "cdcurraccdesc",
+    "prcurraccpersonalinfo",
+    "prcurracccommunication",
+    "prcurraccpostaladdress",
+    "cdcity",
+    "cdpricegroup",
+    "cdpaymentplan",
+    "cdsalesperson"
+  ],
+  "cdcurraccdesc": [
+    "cdcurracc"
+  ],
+  "prcurraccpersonalinfo": [
+    "cdcurracc"
+  ],
+  "prcurracccommunication": [
+    "cdcurracc"
+  ],
+  "prcurraccpostaladdress": [
+    "cdcurracc",
+    "cdcity",
+    "cddistrict",
+    "cdstate",
+    "cdcountrydesc"
+  ],
+  "cdcurraccattributedesc": [
+    "cdcurracc"
+  ],
+  "cdcity": [
+    "cdcitydesc",
+    "cdcountrydesc",
+    "cdstate"
+  ],
+  "cdcitydesc": [
+    "cdcity"
+  ],
+  "cddistrict": [
+    "cddistrictdesc",
+    "cdcity"
+  ],
+  "cddistrictdesc": [
+    "cddistrict"
+  ],
+  "cdstate": [
+    "cdstatedesc",
+    "cdcountrydesc"
+  ],
+  "cdstatedesc": [
+    "cdstate"
+  ],
+  "cdcountrydesc": [],
+  "cdoffice": [
+    "cdofficedesc"
+  ],
+  "cdofficedesc": [
+    "cdoffice"
+  ],
+  "cdwarehouse": [
+    "cdwarehousedesc",
+    "cdoffice"
+  ],
+  "cdwarehousedesc": [
+    "cdwarehouse"
+  ],
+  "cdsalesperson": [
+    "cdcurracc"
+  ],
+  "cdpricegroup": [
+    "cdpricegroupdesc"
+  ],
+  "cdpricegroupdesc": [
+    "cdpricegroup"
+  ],
+  "cdpaymentplan": [
+    "cdpaymentplandesc"
+  ],
+  "cdpaymentplandesc": [
+    "cdpaymentplan"
+  ],
+  "cdcostofgoodssoldperiod": [],
+  "dfmonthlyturnovertarget": [
+    "cdoffice",
+    "cdsalesperson"
+  ],
+  "dfstoretotaldiscountauthority": [
+    "cdoffice"
+  ],
+  "pramountrulebracket": []
+}
